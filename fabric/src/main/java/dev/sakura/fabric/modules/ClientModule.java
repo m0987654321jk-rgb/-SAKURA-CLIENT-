@@ -1,3 +1,4 @@
+
 package dev.sakura.fabric.modules;
 
 public final class ClientModule {
@@ -12,10 +13,27 @@ public final class ClientModule {
         this.description = description;
     }
 
-    public String name() { return name; }
-    public String category() { return category; }
-    public String description() { return description; }
-    public boolean enabled() { return enabled; }
-    public void toggle() { enabled = !enabled; }
-    public void setEnabled(boolean value) { enabled = value; }
+    public String name() {
+        return name;
+    }
+
+    public String category() {
+        return category;
+    }
+
+    public String description() {
+        return description;
+    }
+
+    public boolean enabled() {
+        return enabled;
+    }
+
+    public void toggle() {
+        enabled = !enabled;
+    }
+
+    public void setEnabled(boolean value) {
+        enabled = value;
+    }
 }
