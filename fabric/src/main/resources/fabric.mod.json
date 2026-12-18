@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sakura",
+  "version": "${version}",
+  "name": "Sakura Client",
+  "description": "A custom sakura-themed client GUI and cosmetic module framework.",
+  "authors": [
+    "Sakura Team"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.sakura.fabric.SakuraClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
